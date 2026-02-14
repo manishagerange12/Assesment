@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Course Portal</title>
+  <style>
+    body { font-family: Arial; margin: 0; background: #f4f6f9; text-align: center; }
+    nav { background: #2c3e50; padding: 15px; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    nav a:hover { color: #f1c40f; }
+    .container { padding: 30px; }
+  </style>
+</head>
+<body>
+
+  <%-include("partials/navbar") %>
+
+  <div class="container">
+    <h1>Course Portal</h1>
+    <h3>Total Courses Available: <%= totalCourses %></h3>
+  </div>
+ <%-include("partials/footer") %>
+</body>
+</html>

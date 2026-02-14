@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Courses</title>
+  <style>
+    body { font-family: Arial; margin: 0; background: #f4f6f9; }
+    nav { background: #2c3e50; padding: 15px; text-align: center; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    nav a:hover { color: #f1c40f; }
+    .container { width: 80%; margin: auto; padding: 20px; text-align: center; }
+    .card {
+      background: white;
+      padding: 20px;
+      margin: 15px auto;
+      width: 60%;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .btn {
+      background: #3498db;
+      color: white;
+      padding: 8px 15px;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+    .btn:hover { background: #2980b9; }
+  </style>
+</head>
+<body>
+
+  <%- include("partials/navbar") %>
+   
+
+  <div class="container">
+    <h1>Available Courses</h1>
+
+    <% courses.forEach(course => { %>
+      <div class="card">
+        <h3><%= course.name %></h3>
+        <p><strong>Duration:</strong> <%= course.duration %></p>
+        <p><strong>Fees:</strong> ₹<%= course.fees %></p>
+        <a class="btn" href="/course/<%= course.id %>">View Details</a>
+      </div>
+    <% }) %>
+  </div>
+ <%-include("partials/footer") %>
+</body>
+</html>
